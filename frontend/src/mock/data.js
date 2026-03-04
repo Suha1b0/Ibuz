@@ -59,86 +59,9 @@ export const portfolioData = [
   }
 ];
 
-export const testimonialsData = [
-  {
-    id: 1,
-    name: "Sarah Johnson",
-    position: "CEO, RetailMax",
-    company: "RetailMax",
-    content: "Working with Ibuz was a game-changer for our business. They delivered a stunning e-commerce platform that exceeded our expectations. Our online sales have tripled!",
-    rating: 5,
-    image: "https://images.unsplash.com/photo-1581065178047-8ee15951ede6"
-  },
-  {
-    id: 2,
-    name: "Michael Chen",
-    position: "Founder, FitLife",
-    company: "FitLife",
-    content: "The team at Ibuz brought our vision to life with an amazing fitness app. Their expertise in mobile development and attention to detail is unmatched.",
-    rating: 5,
-    image: "https://images.unsplash.com/photo-1758599543154-76ec1c4257df"
-  },
-  {
-    id: 3,
-    name: "Emily Rodriguez",
-    position: "CTO, TechCorp",
-    company: "TechCorp",
-    content: "Ibuz provided exceptional IT consultation that transformed our infrastructure. The cloud migration was seamless and the cost savings are significant.",
-    rating: 5,
-    image: "https://images.unsplash.com/photo-1629507313712-f21468afdf2e"
-  }
-];
+export const testimonialsData = [];
 
-export const teamData = [
-  {
-    id: 1,
-    name: "Alex Thompson",
-    position: "Lead Developer",
-    bio: "Full-stack expert with 8+ years of experience in building scalable applications.",
-    image: "https://images.unsplash.com/photo-1758599543154-76ec1c4257df",
-    social: {
-      linkedin: "#",
-      github: "#",
-      twitter: "#"
-    }
-  },
-  {
-    id: 2,
-    name: "Jessica Martinez",
-    position: "UI/UX Designer",
-    bio: "Creative designer passionate about crafting intuitive and beautiful user experiences.",
-    image: "https://images.unsplash.com/photo-1581065178047-8ee15951ede6",
-    social: {
-      linkedin: "#",
-      github: "#",
-      twitter: "#"
-    }
-  },
-  {
-    id: 3,
-    name: "David Park",
-    position: "Mobile App Specialist",
-    bio: "iOS and Android development expert creating seamless cross-platform experiences.",
-    image: "https://images.unsplash.com/photo-1629507208649-70919ca33793",
-    social: {
-      linkedin: "#",
-      github: "#",
-      twitter: "#"
-    }
-  },
-  {
-    id: 4,
-    name: "Sophia Williams",
-    position: "IT Consultant",
-    bio: "Strategic advisor helping businesses navigate digital transformation with confidence.",
-    image: "https://images.unsplash.com/photo-1629507313712-f21468afdf2e",
-    social: {
-      linkedin: "#",
-      github: "#",
-      twitter: "#"
-    }
-  }
-];
+export const teamData = [];
 
 export const aboutData = {
   title: "About Ibuz",
@@ -146,9 +69,9 @@ export const aboutData = {
   description: "Ibuz is a dynamic software development company dedicated to transforming businesses through innovative technology solutions. Founded with a vision to bridge the gap between ideas and execution, we specialize in website development, mobile app creation, and IT consultation.",
   mission: "Our mission is to empower businesses with cutting-edge technology solutions that drive growth, efficiency, and innovation.",
   stats: [
-    { label: "Projects Completed", value: "150+", icon: "CheckCircle2" },
-    { label: "Happy Clients", value: "80+", icon: "Users" },
-    { label: "Years Experience", value: "5+", icon: "Award" },
+    { label: "Projects Completed", value: "20+", icon: "CheckCircle2" },
+    { label: "Happy Clients", value: "20+", icon: "Users" },
+    { label: "Years Experience", value: "4+", icon: "Award" },
     { label: "Team Members", value: "20+", icon: "Heart" }
   ]
 };
@@ -157,13 +80,31 @@ export const contactData = {
   title: "Let's Build Something Amazing Together",
   subtitle: "Get in Touch",
   description: "Have a project in mind? We'd love to hear about it. Reach out and let's discuss how we can help bring your vision to life.",
-  email: "hello@ibuz.com",
-  phone: "+1 (555) 123-4567",
-  address: "123 Tech Street, Innovation City, IC 12345",
+  email: "sshuaibsmart@gmail.com",
+  phone: "+91-9844967698",
+  address: "Sadashivanagar, Tumakuru 572101",
   socialMedia: {
     linkedin: "#",
     twitter: "#",
     facebook: "#",
     instagram: "#"
+  }
+};
+
+export const founderData = {
+  name: "Shuaib",
+  title: "Founder & CEO",
+  bio: "Passionate about transforming businesses through innovative technology solutions. With years of experience in software development and IT consultation, Shuaib founded Ibuz to help businesses thrive in the digital age.",
+  image: "https://customer-assets.emergentagent.com/job_ibuz-tech-portal/artifacts/i2pcqc9k_DSC_2356.jpeg",
+  expertise: [
+    "Software Architecture",
+    "Business Strategy",
+    "Digital Transformation",
+    "Team Leadership"
+  ],
+  social: {
+    linkedin: "#",
+    github: "#",
+    twitter: "#"
   }
 };

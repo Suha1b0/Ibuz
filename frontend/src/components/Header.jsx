@@ -27,8 +27,7 @@ export const Header = () => {
     { label: 'Services', id: 'services' },
     { label: 'Portfolio', id: 'portfolio' },
     { label: 'About', id: 'about' },
-    { label: 'Team', id: 'team' },
-    { label: 'Testimonials', id: 'testimonials' },
+    { label: 'Founder', id: 'founder' },
     { label: 'Contact', id: 'contact' }
   ];
 
