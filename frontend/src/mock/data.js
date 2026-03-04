@@ -48,16 +48,6 @@ export const portfolioData = [
     results: "300% increase in online sales"
   },
   {
-    id: 2,
-    title: "Fitness Tracking App",
-    client: "FitLife",
-    category: "App Development",
-    description: "Mobile app for tracking workouts, nutrition, and health metrics with AI-powered recommendations.",
-    image: "https://images.unsplash.com/photo-1609921212029-bb5a28e60960",
-    technologies: ["React Native", "Firebase", "TensorFlow"],
-    results: "50K+ active users"
-  },
-  {
     id: 3,
     title: "Cloud Migration",
     client: "TechCorp",
@@ -66,16 +56,6 @@ export const portfolioData = [
     image: "https://images.unsplash.com/photo-1597740985671-2a8a3b80502e",
     technologies: ["AWS", "Docker", "Kubernetes"],
     results: "60% cost reduction"
-  },
-  {
-    id: 4,
-    title: "Healthcare Portal",
-    client: "MediCare",
-    category: "Web Development",
-    description: "Patient management system with appointment scheduling and telemedicine features.",
-    image: "https://images.unsplash.com/photo-1521737852567-6949f3f9f2b5",
-    technologies: ["React", "Python", "PostgreSQL"],
-    results: "10K+ patients managed"
   }
 ];
 
