@@ -39,12 +39,11 @@ export const Header = () => {
       <nav className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
-          <div className="flex-shrink-0 cursor-pointer" onClick={() => scrollToSection('hero')}>
+          <div className="flex-shrink-0 cursor-pointer logo-container" onClick={() => scrollToSection('hero')}>
             <img 
               src="https://customer-assets.emergentagent.com/job_cc5922f6-dd2f-4619-8da2-3b8933af56de/artifacts/dg1rcul9_ChatGPT%20Image%20Mar%204%2C%202026%2C%2010_30_24%20AM.png" 
               alt="Ibuz Logo" 
-              className="h-12 w-auto object-contain mix-blend-lighten"
-              style={{ filter: 'drop-shadow(0 0 10px rgba(6, 182, 212, 0.3))' }}
+              className="h-14 w-auto object-contain logo-image"
             />
           </div>
 
