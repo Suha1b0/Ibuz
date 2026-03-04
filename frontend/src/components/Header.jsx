@@ -43,7 +43,8 @@ export const Header = () => {
             <img 
               src="https://customer-assets.emergentagent.com/job_cc5922f6-dd2f-4619-8da2-3b8933af56de/artifacts/dg1rcul9_ChatGPT%20Image%20Mar%204%2C%202026%2C%2010_30_24%20AM.png" 
               alt="Ibuz Logo" 
-              className="h-12 w-auto"
+              className="h-12 w-auto object-contain mix-blend-lighten"
+              style={{ filter: 'drop-shadow(0 0 10px rgba(6, 182, 212, 0.3))' }}
             />
           </div>
 

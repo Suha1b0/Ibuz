@@ -26,7 +26,8 @@ export const Footer = () => {
             <img 
               src="https://customer-assets.emergentagent.com/job_cc5922f6-dd2f-4619-8da2-3b8933af56de/artifacts/dg1rcul9_ChatGPT%20Image%20Mar%204%2C%202026%2C%2010_30_24%20AM.png" 
               alt="Ibuz Logo" 
-              className="h-12 w-auto mb-4"
+              className="h-12 w-auto mb-4 object-contain mix-blend-lighten"
+              style={{ filter: 'drop-shadow(0 0 8px rgba(6, 182, 212, 0.2))' }}
             />
             <p className="text-slate-400 text-sm leading-relaxed mb-4">
               Transforming businesses through innovative software solutions. Your trusted partner in digital excellence.
